@@ -526,6 +526,8 @@ fn parse_pos(s: &str) -> Option<u32> {
 - **enum にバリアントを追加すると、対応漏れの `match` がすべてコンパイルエラーになる**。リファクタリングの安全網として強力
 - `match` は式なので値を返せる（L2）
 
+> S6 の詳しい解説（パターンの種類、分解、スライスパターン、パターンと所有権、`let-else` / let chains、網羅性、enum による状態設計）は [`rust-pattern-matching.md`](rust-pattern-matching.md) を参照。
+
 ### S7 スマートポインタ — `Box` / `Rc` / `RefCell`
 
 「所有の形」を型で選ぶ。

@@ -15,5 +15,9 @@ name = "ownership"
 version = "0.1.0"
 
 [[package]]
+name = "patterns"
+version = "0.1.0"
+
+[[package]]
 name = "traits"
 version = "0.1.0"

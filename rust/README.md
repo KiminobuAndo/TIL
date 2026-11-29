@@ -81,6 +81,7 @@ rust/
 所有権・借用・ライフタイム（S1〜S3）の深掘りは `notes/rust-ownership-borrowing.md`（サンプルは `cargo run -p ownership`）。
 `Option` / `Result` とエラー処理（S4）の深掘りは `notes/rust-error-handling.md`（サンプルは `cargo run -p errors`）。
 trait とジェネリクス（S5）の深掘りは `notes/rust-traits-generics.md`（サンプルは `cargo run -p traits`）。
+パターンマッチ（S6）の深掘りは `notes/rust-pattern-matching.md`（サンプルは `cargo run -p patterns`）。
 
 ### ステージ1.5: 最小実装による文法定着
 
