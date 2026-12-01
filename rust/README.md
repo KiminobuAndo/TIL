@@ -83,6 +83,7 @@ rust/
 `Option` / `Result` とエラー処理（S4）の深掘りは `notes/rust-error-handling.md`（サンプルは `cargo run -p errors`）。
 trait とジェネリクス（S5）の深掘りは `notes/rust-traits-generics.md`（サンプルは `cargo run -p traits`）。
 パターンマッチ（S6）の深掘りは `notes/rust-pattern-matching.md`（サンプルは `cargo run -p patterns`）。
+スマートポインタ（S7）の深掘りは `notes/rust-smart-pointers.md`（対応する crate は未作成）。
 
 ### ステージ1.5: 最小実装による文法定着
 
