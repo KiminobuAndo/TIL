@@ -569,6 +569,8 @@ println!("{}", shared.borrow());       // 10
 
 - `Rc` 同士で循環参照を作るとリークする → 片方を `Weak<T>` にする
 
+> S7 の詳しい解説（`Deref` / `Drop`、`Rc` の API、内部可変性と実行時の借用検査、`Weak`、`Arc` / `Mutex`、`Cow`、ID を使う設計）は [`rust-smart-pointers.md`](rust-smart-pointers.md) を参照。
+
 ### S8 マクロ
 
 ```rust
