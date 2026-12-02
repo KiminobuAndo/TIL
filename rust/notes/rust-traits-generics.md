@@ -367,6 +367,8 @@ vtable に載せられないメソッドを持つ trait は `dyn` にできな�
 - 「**異なる型を 1 つのコレクションに入れたい**」「**実行時の設定で実装を切り替えたい**」「**プラグインのように後から種類が増える**」なら `dyn`
 - エラー型の `Box<dyn Error>`（S4）は、「どんなエラーでも入る」ために `dyn` を使っている例
 
+> vtable の中身、`dyn Trait + Send`、dyn compatibility の回避策、supertrait と upcasting、`Any` によるダウンキャスト、`enum` との使い分けは [`rust-trait-objects.md`](rust-trait-objects.md) を参照。
+
 ---
 
 ## 5. 関連型と標準 trait
@@ -400,6 +402,8 @@ for n in Countdown(3) { ... }                 // for にも渡せる
 | 向いている場面 | 「入力が決まれば出力の型も決まる」 | 「いろいろな型から変換できる」 |
 
 `Add` の `type Output` も関連型（`a + b` の結果の型は `a` と `b` の型で決まる）。
+
+> 関連型への境界、完全修飾構文、関連定数、GAT は [`rust-trait-objects.md`](rust-trait-objects.md) の 6〜7 章を参照。
 
 ### よく使う標準 trait
 
