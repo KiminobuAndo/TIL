@@ -82,6 +82,7 @@ rust/
 ライフタイム（S3）のさらに詳しい解説は `notes/rust-lifetimes.md`（対応する crate は未作成）。
 `Option` / `Result` とエラー処理（S4）の深掘りは `notes/rust-error-handling.md`（サンプルは `cargo run -p errors`）。
 trait とジェネリクス（S5）の深掘りは `notes/rust-traits-generics.md`（サンプルは `cargo run -p traits`）。
+trait オブジェクト（`dyn`）と関連型（S5 続編）の深掘りは `notes/rust-trait-objects.md`（対応する crate は未作成）。
 パターンマッチ（S6）の深掘りは `notes/rust-pattern-matching.md`（サンプルは `cargo run -p patterns`）。
 スマートポインタ（S7）の深掘りは `notes/rust-smart-pointers.md`（対応する crate は未作成）。
 
