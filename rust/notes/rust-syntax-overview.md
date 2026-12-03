@@ -161,6 +161,8 @@ let owned = consume();
 | `FnMut` | 可変借用 `&mut` | 何度でも（ただし同時に 1 つ） |
 | `FnOnce` | 所有権を奪う | 1 回だけ |
 
+捕捉の仕方と `Fn` 系の関係、受け取り方・返し方は [`rust-closures.md`](rust-closures.md) で詳しく扱う。
+
 ### L6 データ構造
 
 ```rust
