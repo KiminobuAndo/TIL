@@ -283,6 +283,8 @@ let total = nums.iter().fold(0, |acc, n| acc + n);
 - `iter()`（`&T` を返す）/ `iter_mut()`（`&mut T`）/ `into_iter()`（`T`、所有権を消費）の 3 種類を使い分ける
 - コンパイル後は手書きループと同等の速度になる（ゼロコスト抽象化）
 
+アダプタと消費メソッドの一覧、`collect` の使い方、自作イテレータ、性能は [`rust-iterators.md`](rust-iterators.md) で詳しく扱う。
+
 ### P3 非同期・並行
 
 ```rust

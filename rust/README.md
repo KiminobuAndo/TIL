@@ -86,6 +86,7 @@ trait オブジェクト（`dyn`）と関連型（S5 続編）の深掘りは `n
 パターンマッチ（S6）の深掘りは `notes/rust-pattern-matching.md`（サンプルは `cargo run -p patterns`）。
 スマートポインタ（S7）の深掘りは `notes/rust-smart-pointers.md`（対応する crate は未作成）。
 クロージャ（L5）の深掘りは `notes/rust-closures.md`（対応する crate は未作成）。
+`Iterator`（P2）の深掘りは `notes/rust-iterators.md`（対応する crate は未作成）。
 
 ### ステージ1.5: 最小実装による文法定着
 
