@@ -4,6 +4,7 @@
 > サンプルコードは `exercises/errors/src/main.rs` に関数単位でまとめてあり、`cargo run -p errors` でそのまま動く（panic の例は `cargo test -p errors`）。
 > エラーになる例はコメントアウトしてあるので、外してエラーメッセージを実際に読むこと。
 > マトリクス（`rust-3layer-matrix.md`）の S4 には**このファイルを写さず**、自分の言葉で書くこと。
+> 続編（`thiserror` / `anyhow` / lib と app の境界 / 終了コード / panic の仕組み）は [`rust-error-handling-advanced.md`](rust-error-handling-advanced.md)。
 
 ---
 
@@ -456,6 +457,8 @@ fn load(path: &str) -> anyhow::Result<String> {
 ```
 
 使うときはコンテナ内で `cargo add thiserror -p <crate名>` のように追加する。
+
+詳しい使い方は続編の [`rust-error-handling-advanced.md`](rust-error-handling-advanced.md) 2〜3 章を参照。
 
 **JS との違い**: JS でも `class CalcError extends Error` で独自エラーは作れるが、`catch (e)` の `e` は型が `unknown` で、何が飛んでくるかは保証されない。Rust の `Result<i64, CalcError>` は「失敗するならこの 5 種類のどれか」を型で約束し、呼び出し側の `match` で網羅性まで検査される。
 
