@@ -3,6 +3,7 @@
 > [`rust-traits-generics.md`](rust-traits-generics.md) の続編。§4（静的ディスパッチと `dyn Trait`）と §5（関連型）の基本はそちらにあるので、先に読むこと。
 > このファイルでは「`dyn Trait` が実際に何をしているか」「`dyn` にできない trait をどう扱うか」「関連型をどう設計するか」を扱う。`dyn Trait` のライフタイムは [`rust-lifetimes.md`](rust-lifetimes.md) の §6、`Box` / `Rc` は [`rust-smart-pointers.md`](rust-smart-pointers.md) を参照。
 > コードは 2024 edition 前提の抜粋（`use` や `main` は適宜省略）。対応する `exercises/` の crate はまだ無く、**サンプル・出力・エラー番号はコンパイラで未検証**。エラーになる例も含め、手元で試して確かめること。
+> さらに続編の [`rust-traits-advanced.md`](rust-traits-advanced.md) では、const generics・`PhantomData`・typestate・sealed trait・RPITIT / trait の中の `async fn` を扱う。
 > マトリクス（`rust-3layer-matrix.md`）の S5 には**このファイルを写さず**、自分の言葉で書くこと。
 
 ---

@@ -3,6 +3,7 @@
 > `rust-syntax-overview.md` の S5（と P1 の `dyn Trait`）を詳しく掘り下げたリファレンス。
 > サンプルコードは `exercises/traits/src/main.rs` に関数単位でまとめてあり、`cargo run -p traits` でそのまま動く（テストは `cargo test -p traits`）。
 > エラーになる例はコメントアウトしてあるので、外してエラーメッセージを実際に読むこと。
+> 続編は [`rust-trait-objects.md`](rust-trait-objects.md)（`dyn`・関連型・GAT）と [`rust-traits-advanced.md`](rust-traits-advanced.md)（const generics・`PhantomData`・typestate・sealed trait・trait の中の `async fn`）。
 > マトリクス（`rust-3layer-matrix.md`）の S5 には**このファイルを写さず**、自分の言葉で書くこと。
 
 ---
