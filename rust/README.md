@@ -89,6 +89,7 @@ const generics・`PhantomData`・typestate・sealed trait・trait の中の `asy
 スマートポインタ（S7）の深掘りは `notes/rust-smart-pointers.md`（対応する crate は未作成）。
 クロージャ（L5）の深掘りは `notes/rust-closures.md`（対応する crate は未作成）。
 `Iterator`（P2）の深掘りは `notes/rust-iterators.md`（対応する crate は未作成）。
+スレッド・`Send` / `Sync`・`Mutex`・チャネル・アトミック型など並行処理（P3 前半）の深掘りは `notes/rust-concurrency.md`（サンプルは `cargo run -p concurrency`）。
 
 ### ステージ1.5: 最小実装による文法定着
 
