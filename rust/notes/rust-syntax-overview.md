@@ -594,6 +594,8 @@ println!("{}", square!(4));             // 16
 - 書式文字列の引数の数・型の不一致はコンパイルエラーになる
 - `#[derive(...)]` や `#[tokio::main]` は**手続き的マクロ**（Rust コードで Rust コードを生成する）
 
+> S8 の詳しい解説（標準マクロ、`macro_rules!` の書き方、フラグメント指定子、繰り返し、衛生性、`#[macro_export]` と `$crate`、手続きマクロの概観）は [`rust-macros.md`](rust-macros.md) を参照。
+
 ### その他の Rust らしさ
 
 | 特徴 | 内容 |

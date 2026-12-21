@@ -88,9 +88,11 @@ const generics・`PhantomData`・typestate・sealed trait・trait の中の `asy
 パターンマッチ（S6）の深掘りは `notes/rust-pattern-matching.md`（サンプルは `cargo run -p patterns`）。
 スマートポインタ（S7）の深掘りは `notes/rust-smart-pointers.md`（対応する crate は未作成）。
 クロージャ（L5）の深掘りは `notes/rust-closures.md`（対応する crate は未作成）。
+モジュールとクレート（L7）の深掘りは `notes/rust-modules-crates.md`（対応する crate は未作成）。
 `Iterator`（P2）の深掘りは `notes/rust-iterators.md`（対応する crate は未作成）。
 スレッド・`Send` / `Sync`・`Mutex`・チャネル・アトミック型など並行処理（P3 前半）の深掘りは `notes/rust-concurrency.md`（サンプルは `cargo run -p concurrency`）。
 `async` / `.await`・tokio・`spawn` / `JoinSet`・キャンセル・`Pin` など非同期処理（P3 後半）の深掘りは `notes/rust-async.md`（サンプルは `cargo run -p async-basics`。初めて外部 crate の tokio を使う）。
+マクロ（S8）の深掘り（標準マクロの読み方・`macro_rules!`・フラグメント指定子・繰り返し・衛生性・`$crate`・手続きマクロの概観）は `notes/rust-macros.md`（サンプルは `cargo run -p macros`）。
 
 ### ステージ1.5: 最小実装による文法定着
 
