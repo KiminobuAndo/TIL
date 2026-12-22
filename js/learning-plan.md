@@ -14,6 +14,7 @@ js/
 ├── js-syntax/         # ステージ1: 文法ノート（3層マトリクスと深掘りノート）
 ├── dom/               # ブラウザ環境: DOM・イベント（既存の browser/step1〜5 もここ）
 ├── nodejs/            # Node.js 環境: ステージ1.5 の課題と、ステージ2 のアプリ
+├── ecosystem/         # 学習トラック①②: JS → TS → React → Next.js と主要ライブラリ・フレームワーク
 └── 一冊ですべて身につくJAVASCRIPT入門講座/  # 教材の写経（参考用。ノートとは分ける）
 ```
 
@@ -127,6 +128,17 @@ Rust のノートと同じ書式（冒頭にマトリクス上の位置・前提
 - `localStorage` による簡単な永続化
 
 ステージ1.5 の ToDo（#5）をブラウザ版に作り直すと、ロジックと表示の分離を体験できる。
+
+---
+
+## 学習トラック: エコシステム（ステージ1〜2 と並行）
+
+JS の周辺技術を「地図」として学ぶ。書けるようになることより、何を解決するための道具かを掴むのが目的。配置と書式は [`CLAUDE.md`](CLAUDE.md) を参照。
+
+- **①** `ecosystem/00-js-ts-react-next.md` — JS → TS → React → Next.js の変遷・特徴・重要構文を Step 形式で（1 本）
+- **②** Node.js / Deno / Bun / Express / Fastify / NestJS / Hono / jQuery / Vue / Angular / Svelte / Nuxt / Astro を、①と比べながら Step 形式で（1 項目 1 本）
+
+ステージ2 で TypeScript・フレームワークを選ぶときの判断材料にする。
 
 ---
 
