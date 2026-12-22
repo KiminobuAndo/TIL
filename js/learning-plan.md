@@ -135,8 +135,10 @@ Rust のノートと同じ書式（冒頭にマトリクス上の位置・前提
 
 JS の周辺技術を「地図」として学ぶ。書けるようになることより、何を解決するための道具かを掴むのが目的。配置と書式は [`CLAUDE.md`](CLAUDE.md) を参照。
 
-- **①** `ecosystem/00-js-ts-react-next.md` — JS → TS → React → Next.js の変遷・特徴・重要構文を Step 形式で（1 本）
-- **②** Node.js / Deno / Bun / Express / Fastify / NestJS / Hono / jQuery / Vue / Angular / Svelte / Nuxt / Astro を、①と比べながら Step 形式で（1 項目 1 本）
+1 単元 1 ファイル、計 17 本。どれも同じ会計の題材（仕訳 → 貸借一致の検査 → 試算表）で書いてあり、見比べながら読める。一覧と読む順は [`ecosystem/README.md`](ecosystem/README.md)。
+
+- **①** 基本の流れ（4 本）: JavaScript → TypeScript → React → Next.js
+- **②** 主要ライブラリ・フレームワーク（13 本）: Node.js / Deno / Bun / Express / Fastify / NestJS / Hono / jQuery / Vue / Angular / Svelte / Nuxt / Astro
 
 ステージ2 で TypeScript・フレームワークを選ぶときの判断材料にする。
 
